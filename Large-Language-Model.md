@@ -25,6 +25,7 @@
 23. [Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation](https://arxiv.org/abs/2305.16938)
 24. [On the Creativity of Large Language Models](https://arxiv.org/abs/2304.00008)
 25. [Alignment for Honesty](https://arxiv.org/abs/2312.07000)
+26. [Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models](https://arxiv.org/abs/2309.01219)
 
 ## Agent and Tool Use
 0. [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)
