@@ -1,4 +1,4 @@
-## Commonsense Reasoning
+## Reasoning
 0. [Mastering the game of Go without human knowledge](https://www.nature.com/articles/nature24270)
 1. [Towards Reasoning in Large Language Models: A Survey](https://arxiv.org/pdf/2212.10403v1.pdf)
 2. [Tree of Thought](https://arxiv.org/abs/2305.10601)
@@ -24,6 +24,7 @@
 22. [COMET: Commonsense Transformers for Automatic Knowledge Graph Construction](https://arxiv.org/abs/1906.05317)
 23. [Few-shot Fine-tuning vs. In-context Learning: A Fair Comparison and Evaluation](https://arxiv.org/abs/2305.16938)
 24. [On the Creativity of Large Language Models](https://arxiv.org/abs/2304.00008)
+25. [Alignment for Honesty](https://arxiv.org/abs/2312.07000)
 
 ## Agent and Tool Use
 0. [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)
