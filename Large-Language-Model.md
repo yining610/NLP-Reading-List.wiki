@@ -26,6 +26,7 @@
 24. [On the Creativity of Large Language Models](https://arxiv.org/abs/2304.00008)
 25. [Alignment for Honesty](https://arxiv.org/abs/2312.07000)
 26. [Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models](https://arxiv.org/abs/2309.01219)
+27. [MacGyver: Are Large Language Models Creative Problem Solvers?](https://arxiv.org/abs/2311.09682)
 
 ## Agent and Tool Use
 0. [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)
