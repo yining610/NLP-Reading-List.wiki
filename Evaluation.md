@@ -5,6 +5,7 @@
 3. [Leakage-Adjusted Simulatability: Can Models Generate Non-Trivial Explanations of Their Behavior in Natural Language?](https://arxiv.org/abs/2010.04119)
 4. [Measuring Association Between Labels and Free-Text Rationales](https://arxiv.org/abs/2010.12762)
 5. [RORA: Robust Free-Text Rationale Evaluation](https://arxiv.org/abs/2402.18678v2)
+6. [Revisiting Out-of-distribution Robustness in NLP: Benchmark, Analysis, and LLMs Evaluations](https://openreview.net/pdf?id=zQU33Uh3qM)
 
 ## Explainability
 0. ["Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
