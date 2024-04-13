@@ -28,6 +28,7 @@
 26. [Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models](https://arxiv.org/abs/2309.01219)
 27. [MacGyver: Are Large Language Models Creative Problem Solvers?](https://arxiv.org/abs/2311.09682)
 28. [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://arxiv.org/abs/2403.09629)
+29. [Planning with Large Language Models for Code Generation](https://arxiv.org/abs/2303.05510)
 
 ## Agent and Tool Use
 0. [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)
