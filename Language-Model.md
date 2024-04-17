@@ -40,3 +40,7 @@
 
 ## Efficiency
 0. [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685)
+
+## Text Generation
+0. [Copy Is All You Need](https://arxiv.org/abs/2307.06962)
+1. [COLD Decoding: Energy-based Constrained Text Generation with Langevin Dynamics](https://arxiv.org/abs/2202.11705)
