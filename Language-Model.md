@@ -29,6 +29,8 @@
 27. [MacGyver: Are Large Language Models Creative Problem Solvers?](https://arxiv.org/abs/2311.09682)
 28. [Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking](https://arxiv.org/abs/2403.09629)
 29. [Planning with Large Language Models for Code Generation](https://arxiv.org/abs/2303.05510)
+30. [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
+31. [DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks](https://arxiv.org/abs/2309.17167)
 
 ## Agent and Tool Use
 0. [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)
