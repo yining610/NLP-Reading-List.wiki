@@ -46,3 +46,6 @@
 ## Text Generation
 0. [Copy Is All You Need](https://arxiv.org/abs/2307.06962)
 1. [COLD Decoding: Energy-based Constrained Text Generation with Langevin Dynamics](https://arxiv.org/abs/2202.11705)
+
+## Instruction Following
+0. [Forcing Diffuse Distributions out of Language Models](https://arxiv.org/pdf/2404.10859)
