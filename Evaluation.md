@@ -8,6 +8,8 @@
 6. [Revisiting Out-of-distribution Robustness in NLP: Benchmark, Analysis, and LLMs Evaluations](https://openreview.net/pdf?id=zQU33Uh3qM)
 7. [FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation](https://arxiv.org/abs/2305.14251)
 8. [CreativEval: Evaluating Creativity of LLM-Based Hardware Code Generation](https://arxiv.org/abs/2404.08806)
+9. [Macgyver: Are large language models creative problem solvers?](https://arxiv.org/abs/2311.09682)
+10. [Dyval: Dynamic evaluation of large language models for reasoning tasks](https://arxiv.org/abs/2309.17167)
 
 ## Explainability
 0. ["Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
