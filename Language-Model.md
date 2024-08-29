@@ -31,6 +31,7 @@
 29. [Planning with Large Language Models for Code Generation](https://arxiv.org/abs/2303.05510)
 30. [Reflexion: Language Agents with Verbal Reinforcement Learning](https://arxiv.org/abs/2303.11366)
 31. [DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks](https://arxiv.org/abs/2309.17167)
+32. [Improve Mathematical Reasoning in Language Models by Automated Process Supervision](https://arxiv.org/abs/2406.06592v1)
 
 ## Agent and Tool Use
 0. [Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)
