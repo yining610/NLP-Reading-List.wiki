@@ -11,6 +11,7 @@
 9. [Macgyver: Are large language models creative problem solvers?](https://arxiv.org/abs/2311.09682)
 10. [Dyval: Dynamic evaluation of large language models for reasoning tasks](https://arxiv.org/abs/2309.17167)
 11. [Core: Robust Factual Precision Scoring with Informative Sub-Claim Identification](https://arxiv.org/abs/2407.03572)
+12. [A Closer Look at Claim Decomposition](https://arxiv.org/abs/2403.11903)
 
 ## Explainability
 0. ["Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
