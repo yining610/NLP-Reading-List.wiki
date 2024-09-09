@@ -13,6 +13,7 @@
 11. [Core: Robust Factual Precision Scoring with Informative Sub-Claim Identification](https://arxiv.org/abs/2407.03572)
 12. [A Closer Look at Claim Decomposition](https://arxiv.org/abs/2403.11903)
 13. [WICE: Real-World Entailment for Claims in Wikipedia](https://aclanthology.org/2023.emnlp-main.470.pdf)
+14. [AVeriTeC: A Dataset for Real-world Claim Verification with Evidence from the Web](https://arxiv.org/abs/2305.13117)
 
 ## Explainability
 0. ["Why Should I Trust You?": Explaining the Predictions of Any Classifier](https://arxiv.org/abs/1602.04938)
