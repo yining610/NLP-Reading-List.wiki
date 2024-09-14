@@ -3,3 +3,4 @@
 2. [Efficient (Soft) Q-Learning for Text Generation with Limited Good Data](https://arxiv.org/abs/2106.07704)
 3. [Fine-Grained Human Feedback Gives Better Rewards for Language Model Training](https://arxiv.org/abs/2306.01693)
 4. [Fine-tuning Language Models for Factuality](https://arxiv.org/abs/2311.08401)
+5. [Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290)
